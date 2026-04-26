@@ -1,0 +1,11 @@
+# Archivo de configuración local que contiene claves sensibles y secretos (¡NUNCA SUBIR!)
+.env
+
+# Directorios de caché de Python (Archivos temporales generados al ejecutar scripts)
+__pycache__/
+
+# Archivos binarios compilados de Python
+*.pyc
+
+# Carpeta de salida/builds del proyecto "drump" (Son archivos autogenerados y no parte del código fuente)
+drump/output/
